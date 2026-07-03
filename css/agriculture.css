@@ -1,0 +1,2 @@
+/* Page specific styles for Agriculture. Shared production styling lives in css/base.css. */
+body[data-page="agriculture"] .page-hero{}

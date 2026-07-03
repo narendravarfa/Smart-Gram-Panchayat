@@ -1,0 +1,2 @@
+/* Page specific styles for Emergency Contacts. Shared production styling lives in css/base.css. */
+body[data-page="emergency"] .page-hero{}

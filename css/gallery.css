@@ -1,0 +1,2 @@
+/* Page specific styles for Gallery. Shared production styling lives in css/base.css. */
+body[data-page="gallery"] .page-hero{}

@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const ctx=document.getElementById('projectChart');if(ctx)new Chart(ctx,{type:'doughnut',data:{labels:['Completed','Ongoing','Planned'],datasets:[{data:[12,6,4],backgroundColor:['#0f766e','#f59e0b','#2563eb']}]},options:{plugins:{legend:{position:'bottom'}}}});});

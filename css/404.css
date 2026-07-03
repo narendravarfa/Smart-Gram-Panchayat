@@ -1,0 +1,3 @@
+/* Page specific styles for 404 Page. Shared production styling lives in css/base.css. */
+body[data-page="404"] .page-hero{}
+body[data-page="404"] .page-hero{min-height:520px}

@@ -1,0 +1,171 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Population, facilities, public utilities, civic infrastructure and essential village facts.">
+  <meta name="keywords" content="Gram Panchayat, Smart Village, Government Schemes, Village Portal, Panchayat Services">
+  <meta name="author" content="Smart Gram Panchayat Demo">
+  <meta name="theme-color" content="#0b7a5b">
+  <title>Village Information | Smart Gram Panchayat Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/village-information.css">
+  <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+</head>
+<body data-page="village">
+  <div id="siteLoader" class="site-loader" aria-label="Loading">
+    <div class="loader-mark"><i class="fa-solid fa-seedling"></i></div>
+    <span data-en="Preparing citizen services" data-hi="नागरिक सेवाएं तैयार हो रही हैं">Preparing citizen services</span>
+  </div>
+  <header class="top-strip">
+    <div class="container-xl d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <span><i class="fa-solid fa-location-dot"></i> <span data-en="Sundarpur Gram Panchayat, India" data-hi="सुंदरपुर ग्राम पंचायत, भारत">Sundarpur Gram Panchayat, India</span></span>
+      <div class="strip-actions">
+        <a href="../pages/emergency-contacts.html"><i class="fa-solid fa-phone-volume"></i> <span data-en="Emergency" data-hi="आपातकाल">Emergency</span></a>
+        <button class="mode-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <div class="language-switch" role="group" aria-label="Language switch">
+          <button type="button" data-lang-choice="en" class="active">English</button>
+          <button type="button" data-lang-choice="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="navbar navbar-expand-xl sticky-top main-nav">
+    <div class="container-xl">
+      <a class="navbar-brand" href="../index.html" aria-label="Smart Gram Panchayat home">
+        <span class="brand-icon"><i class="fa-solid fa-building-columns"></i></span>
+        <span><strong data-en="Smart Gram Panchayat" data-hi="स्मार्ट ग्राम पंचायत">Smart Gram Panchayat</strong><small data-en="Citizen First Digital Village" data-hi="नागरिक प्रथम डिजिटल गांव">Citizen First Digital Village</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+<li class="nav-item"><a class="nav-link" href="../index.html" data-en="Home" data-hi="मुख्य">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/about.html" data-en="About" data-hi="परिचय">About</a></li>
+<li class="nav-item"><a class="nav-link active" href="../pages/village-information.html" data-en="Village" data-hi="ग्राम">Village</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/panchayat-members.html" data-en="Members" data-hi="सदस्य">Members</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/government-schemes.html" data-en="Schemes" data-hi="योजनाएं">Schemes</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/development-projects.html" data-en="Projects" data-hi="परियोजनाएं">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/agriculture.html" data-en="Agriculture" data-hi="कृषि">Agriculture</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/weather.html" data-en="Weather" data-hi="मौसम">Weather</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/mandi-prices.html" data-en="Mandi" data-hi="मंडी">Mandi</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/notice-board.html" data-en="Notices" data-hi="सूचनाएं">Notices</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/gallery.html" data-en="Gallery" data-hi="गैलरी">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/downloads.html" data-en="Downloads" data-hi="डाउनलोड">Downloads</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/emergency-contacts.html" data-en="Emergency" data-hi="आपात">Emergency</a></li>
+<li class="nav-item"><a class="nav-link" href="../pages/contact.html" data-en="Contact" data-hi="संपर्क">Contact</a></li>
+        </ul>
+        <button class="btn btn-search ms-xl-3" data-search-open type="button"><i class="fa-solid fa-magnifying-glass"></i><span data-en="Search" data-hi="खोज">Search</span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-panel">
+      <button class="icon-close" data-search-close type="button" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+      <label for="globalSearch" data-en="Search portal" data-hi="पोर्टल खोजें">Search portal</label>
+      <input id="globalSearch" type="search" placeholder="Type scheme, notice, contact..." data-placeholder-en="Type scheme, notice, contact..." data-placeholder-hi="योजना, सूचना, संपर्क लिखें...">
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+  <section class="page-hero">
+    <div class="hero-bg"></div>
+    <div class="container-xl">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7" data-aos="fade-up">
+          <span class="eyebrow" data-en="Digital Village Services" data-hi="डिजिटल ग्राम सेवाएं">Digital Village Services</span>
+          <h1 data-en="Village Information" data-hi="ग्राम जानकारी">Village Information</h1>
+          <p data-en="Population, facilities, public utilities, civic infrastructure and essential village facts." data-hi="जनसंख्या, सुविधाएं, सार्वजनिक उपयोगिताएं, नागरिक ढांचा और आवश्यक ग्राम तथ्य।">Population, facilities, public utilities, civic infrastructure and essential village facts.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary-gradient" href="#mainContent"><i class="fa-solid fa-arrow-down"></i><span data-en="Explore" data-hi="देखें">Explore</span></a>
+            <a class="btn btn-glass" href="contact.html"><i class="fa-solid fa-message"></i><span data-en="Contact Office" data-hi="कार्यालय संपर्क">Contact Office</span></a>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="zoom-in">
+          <div class="hero-card floating-card">
+            <img src="https://images.unsplash.com/photo-1593939535589-8356e421b3cc?auto=format&fit=crop&w=900&q=80" alt="Indian village landscape" loading="lazy">
+            <div class="hero-card-stat">
+              <strong class="counter" data-count="12480">0</strong>
+              <span data-en="Citizens Served" data-hi="लाभान्वित नागरिक">Citizens Served</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="mainContent">
+  <section><div class="container-xl"><div class="row g-4"><div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-users"></i><h3 data-en="Population" data-hi="जनसंख्या">Population</h3><p data-en="12,480 residents across 2,460 households." data-hi="2,460 परिवारों में 12,480 निवासी।">12,480 residents across 2,460 households.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-map"></i><h3 data-en="Area" data-hi="क्षेत्रफल">Area</h3><p data-en="1,850 hectares with farmland and residential clusters." data-hi="कृषि भूमि और आवासीय समूहों सहित 1,850 हेक्टेयर।">1,850 hectares with farmland and residential clusters.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-graduation-cap"></i><h3 data-en="Literacy" data-hi="साक्षरता">Literacy</h3><p data-en="Estimated literacy rate of 92 percent." data-hi="अनुमानित साक्षरता दर 92 प्रतिशत।">Estimated literacy rate of 92 percent.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-school"></i><h3 data-en="Schools" data-hi="विद्यालय">Schools</h3><p data-en="Two primary schools and one senior secondary school." data-hi="दो प्राथमिक और एक वरिष्ठ माध्यमिक विद्यालय।">Two primary schools and one senior secondary school.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-hospital"></i><h3 data-en="Hospitals" data-hi="अस्पताल">Hospitals</h3><p data-en="One health sub-centre with weekly doctor visit." data-hi="साप्ताहिक डॉक्टर विजिट वाला एक स्वास्थ्य उपकेंद्र।">One health sub-centre with weekly doctor visit.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-building-columns"></i><h3 data-en="Banks" data-hi="बैंक">Banks</h3><p data-en="Banking correspondent and nearby branch facility." data-hi="बैंकिंग प्रतिनिधि और निकट शाखा सुविधा।">Banking correspondent and nearby branch facility.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-envelopes-bulk"></i><h3 data-en="Post Office" data-hi="डाकघर">Post Office</h3><p data-en="Branch post office serves the village cluster." data-hi="शाखा डाकघर ग्राम समूह को सेवा देता है।">Branch post office serves the village cluster.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-shield-halved"></i><h3 data-en="Police Station" data-hi="पुलिस थाना">Police Station</h3><p data-en="Nearest police station is 7 km away." data-hi="निकटतम पुलिस थाना 7 किमी दूर है।">Nearest police station is 7 km away.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-faucet-drip"></i><h3 data-en="Water Supply" data-hi="जल आपूर्ति">Water Supply</h3><p data-en="Piped supply and handpump points available." data-hi="पाइप जल और हैंडपंप उपलब्ध हैं।">Piped supply and handpump points available.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-road"></i><h3 data-en="Road Network" data-hi="सड़क नेटवर्क">Road Network</h3><p data-en="Internal CC roads and district road connectivity." data-hi="आंतरिक सीसी सड़कें और जिला सड़क संपर्क।">Internal CC roads and district road connectivity.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-bolt"></i><h3 data-en="Electricity" data-hi="बिजली">Electricity</h3><p data-en="Household electricity coverage with street lights." data-hi="स्ट्रीट लाइट सहित घरेलू बिजली कवरेज।">Household electricity coverage with street lights.</p></article></div>
+<div class="col-md-6 col-xl-3" data-aos="fade-up"><article class="info-card"><i class="fa-solid fa-wifi"></i><h3 data-en="Internet Availability" data-hi="इंटरनेट उपलब्धता">Internet Availability</h3><p data-en="4G coverage and common service centre support." data-hi="4G कवरेज और कॉमन सर्विस सेंटर सहायता।">4G coverage and common service centre support.</p></article></div></div></div></section>
+  <section class="soft-band"><div class="container-xl"><div class="row g-4"><div class="col-lg-6"><div class="glass-card p-4 chart-box"><h2 data-en="Facilities Overview" data-hi="सुविधा अवलोकन">Facilities Overview</h2><canvas id="facilityChart"></canvas></div></div><div class="col-lg-6"><div id="villageMap" class="map-box"></div></div></div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h2 data-en="Smart Gram Panchayat" data-hi="स्मार्ट ग्राम पंचायत">Smart Gram Panchayat</h2>
+          <p data-en="A bilingual educational demonstration portal for transparent local governance and citizen services." data-hi="पारदर्शी स्थानीय शासन और नागरिक सेवाओं के लिए द्विभाषी शैक्षिक डेमो पोर्टल।">A bilingual educational demonstration portal for transparent local governance and citizen services.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 data-en="Services" data-hi="सेवाएं">Services</h3>
+          <a href="../pages/government-schemes.html" data-en="Schemes" data-hi="योजनाएं">Schemes</a>
+          <a href="../pages/downloads.html" data-en="Downloads" data-hi="डाउनलोड">Downloads</a>
+          <a href="../pages/notice-board.html" data-en="Notices" data-hi="सूचनाएं">Notices</a>
+          <a href="../pages/contact.html" data-en="Contact" data-hi="संपर्क">Contact</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 data-en="Village" data-hi="ग्राम">Village</h3>
+          <a href="../pages/village-information.html" data-en="Information" data-hi="जानकारी">Information</a>
+          <a href="../pages/panchayat-members.html" data-en="Members" data-hi="सदस्य">Members</a>
+          <a href="../pages/development-projects.html" data-en="Projects" data-hi="परियोजनाएं">Projects</a>
+          <a href="../pages/gallery.html" data-en="Gallery" data-hi="गैलरी">Gallery</a>
+        </div>
+        <div class="col-lg-4">
+          <h3 data-en="Newsletter" data-hi="समाचार पत्र">Newsletter</h3>
+          <p data-en="Get important public notices and community updates." data-hi="महत्वपूर्ण सार्वजनिक सूचनाएं और सामुदायिक अपडेट प्राप्त करें।">Get important public notices and community updates.</p>
+          <form class="newsletter-form">
+            <input type="email" aria-label="Email" placeholder="citizen@example.com">
+            <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          <strong class="official-warning" data-en="This website is NOT an official Government website." data-hi="यह वेबसाइट आधिकारिक सरकारी वेबसाइट नहीं है।">This website is NOT an official Government website.</strong>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-en="Educational demonstration project. Verify information through official portals." data-hi="शैक्षिक डेमो परियोजना। जानकारी आधिकारिक पोर्टल से सत्यापित करें।">Educational demonstration project. Verify information through official portals.</span>
+        <span><a href="../pages/privacy-policy.html" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a> · <a href="../pages/disclaimer.html" data-en="Disclaimer" data-hi="अस्वीकरण">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/village-information.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initGoogleVillageMap"></script>
+</body>
+</html>
+

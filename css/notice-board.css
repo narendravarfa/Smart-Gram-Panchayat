@@ -1,0 +1,32 @@
+﻿.soft-band { background: linear-gradient(135deg, rgba(11,122,91,.08), rgba(245,159,0,.1)); }
+.rounded-img { border-radius: var(--radius); min-height: 420px; width: 100%; object-fit: cover; box-shadow: var(--shadow); }
+.weather-widget { padding: 30px; min-height: 100%; }
+.weather-main { display: flex; align-items: center; gap: 18px; margin: 20px 0; }
+.weather-main i { font-size: 3rem; color: var(--saffron); }
+.weather-main strong { font-size: 3.1rem; font-weight: 900; }
+.gallery-strip img, #galleryGrid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.notice-list { display: grid; gap: 16px; }
+.member-card { overflow: hidden; }
+.member-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.member-card div { padding: 22px; }
+.member-card span { color: var(--green); font-weight: 900; }
+.member-card h3 { font-weight: 900; margin: .35rem 0; }
+.member-card p { color: var(--muted); }
+.member-card a { color: var(--green); font-weight: 800; }
+.scheme-card { padding: 24px; }
+.scheme-card h3 { font-weight: 900; }
+.scheme-card p, .scheme-card li { color: var(--muted); }
+.scheme-icon { width: 58px; height: 58px; display: grid; place-items: center; border-radius: var(--radius); background: rgba(11,122,91,.12); color: var(--green); font-size: 1.7rem; margin-bottom: 18px; }
+.scheme-card ul { padding-left: 18px; }
+.mandi-table { color: var(--ink); }
+.filter-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.gallery-item { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 2500; display: none; place-items: center; background: rgba(0,0,0,.82); padding: 24px; }
+.lightbox.open { display: grid; }
+.lightbox img { max-height: 84vh; border-radius: var(--radius); }
+.lightbox button { position: fixed; top: 20px; right: 20px; width: 46px; height: 46px; border-radius: 50%; border: 0; }
+.legal-copy { max-width: 900px; margin: 0 auto; }
+.legal-copy h2, .legal-copy h3 { font-weight: 900; }
+.error-code { font-size: clamp(5rem, 18vw, 12rem); font-weight: 900; color: var(--green); }
+@media (max-width: 767px) { .rounded-img { min-height: 260px; } .weather-main strong { font-size: 2.35rem; } }
+
